@@ -1,0 +1,85 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  padding: 20px;
+}
+
+.slider-wrapper {
+  display: block;
+  position: relative;
+  height: 600px;
+  width: 100%;
+}
+.slider-image img {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: 0.5s all;
+}
+.slider-image.active img{ 
+  opacity: 1;
+  transition: 0.5s all;
+}
+
+.slider-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.bullets {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.bullet {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background: #ffffff50;
+  cursor: pointer;
+}
+.bullet.active {
+  background-color: #fff;
+}
+.slider-navigation button {
+  position: absolute;
+  top: 50%;
+  transform: translate(0,-50%);
+  display: inline-block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  width: 50px;
+  background: #ffffff50;
+  border-radius: 50%;
+  border: none;
+  font-size: 32px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.slider-navigation button:first-child {
+  left: 10px;
+}
+.slider-navigation button:last-child {
+  right: 10px;
+}
+.slider-clounts {
+  margin-top: 16px;
+  text-align: center;
+}
